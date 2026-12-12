@@ -1,6 +1,6 @@
 # HyperIcon Studio
 
-> **Türkçe Özet:** Rootlu **HyperOS 4 (Android 14+ / 17+)** cihazlar için geliştirilmiş, iOS tarzı simge özelleştirme (Açık, Koyu, Renkli/Tinted, Otomatik) uygulamasıdır. Klasik Xposed/Launcher3 hook'ları yerine `libsu` üzerinden doğrudan `/data/system/theme/icons` sistem teması enjeksiyonu, şeffaf buzlu cam iOS alt paneli, gerçek duvar kağıdı renk damlalığı, SHA-256 doğrulamalı tek tıkla geri yükleme, artımlı yeni uygulama yaması ve 25 sn Safe-Mode başlatıcı koruması sunar.
+> **Türkçe Özet:** Rootlu **HyperOS 4 (Android 17+)** cihazlar için geliştirilmiş, iOS tarzı simge özelleştirme (Açık, Koyu, Renkli/Tinted, Otomatik) uygulamasıdır. Klasik Xposed/Launcher3 hook'ları yerine `libsu` üzerinden doğrudan `/data/system/theme/icons` sistem teması enjeksiyonu, şeffaf buzlu cam iOS alt paneli, gerçek duvar kağıdı renk damlalığı, SHA-256 doğrulamalı tek tıkla geri yükleme, artımlı yeni uygulama yaması ve 25 sn Safe-Mode başlatıcı koruması sunar.
 
 ---
 
