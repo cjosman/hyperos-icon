@@ -26,7 +26,7 @@
 | :---: | :---: | :---: |
 | ![Preview](docs/screenshots/preview.png) | ![iOS Sheet](docs/screenshots/ios_sheet.png) | ![Eyedropper](docs/screenshots/eyedropper.png) |
 
-*(Place actual device screenshots under `docs/screenshots/` as `preview.png`, `ios_sheet.png`, and `eyedropper.png`.)*
+
 
 ---
 
