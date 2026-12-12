@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="customize_sheet"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_customize"
+        android:shortcutShortLabel="@string/shortcut_customize_short"
+        android:shortcutLongLabel="@string/shortcut_customize_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.hypericon.studio"
+            android:targetClass="com.hypericon.studio.ui.customize.CustomizeActivity" />
+    </shortcut>
+</shortcuts>
